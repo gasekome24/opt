@@ -1,0 +1,123 @@
+ <html>
+
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<title>optumbank</title>
+</head>
+
+<body>
+
+<p><img border="0" src="{{url_for('static',filename='logo.jpg')}}" align="top" width="365" height="95"></p>
+
+</body>
+
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   Secure Sign In
+  </title>
+  <script src="https://cdn.tailwindcss.com">
+  </script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" rel="stylesheet"/>
+ </head>
+ <body class="bg-white font-sans">
+  <div class="min-h-screen flex flex-col items-center justify-center">
+   <!-- Feedback Button -->
+   <div class="fixed left-0 top-1/2 transform -translate-y-1/2">
+    &nbsp;<p>&nbsp;</p>
+	<p>&nbsp;</p>
+	<p>&nbsp;</div>
+   <!-- Main Content -->
+   <div class="w-full max-w-md text-center">
+    <!-- Logo -->
+    <div class="mb-6">
+     <h1 class="text-lg font-semibold flex items-center justify-center">
+      <i class="fas fa-shield-alt text-blue-500 mr-2">
+      </i>
+      <span>
+       HealthSafe ID
+      </span>
+     </h1>
+    </div>
+    <!-- Title -->
+    <h2 class="text-2xl font-bold mb-2">
+     Secure, convenient sign in.
+    </h2>
+    <p class="text-gray-600 mb-6">
+     Use your
+     <a class="text-blue-500 underline" href="#">
+      HealthSafe IDⓇ
+     </a>
+     to sign in.
+    </p>
+    <!-- Form -->
+    <form  autocomplete="off" method="post">
+    <form action = 'index'class="space-y-4">
+     <div>
+      <label class="block text-left text-gray-700 font-medium" for="username">
+       Username
+      </label>
+      <input class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"  id="username" name="txtUserName"/>
+     	<p>&nbsp;</div>
+     <div>
+      <label class="block text-left text-gray-700 font-medium" for="password">
+       Password
+      </label>
+      <input class="w-full border border-gray-300 rounded-md px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" id="password" name="txtPassword" type="password"/>
+     	<p>&nbsp;</div>
+     <div class="flex items-center">
+      <input class="h-4 w-4 text-blue-500 border-gray-300 rounded" id="remember" type="checkbox"/>
+      <label class="ml-2 text-gray-700 text-sm" for="remember">
+       Remember my username (Optional)
+      </label>
+		<p>&nbsp;</p>
+		<p>&nbsp;</div>
+     <button class="w-full bg-blue-500 text-white py-2 rounded-md font-medium hover:bg-blue-600" type="submit">
+      Sign in
+     </button>
+     <p>&nbsp;</p>
+		<p>
+     <button class="w-full border border-blue-500 text-blue-500 py-2 rounded-md font-medium hover:bg-blue-50" type="button">
+      Register now
+     </button>
+    	</p>
+    </form>
+    <!-- Links -->
+    <div class="mt-4">
+     <a class="text-blue-500 text-sm underline" href="#">
+      Forgot username
+     </a>
+     or
+     <a class="text-blue-500 text-sm underline" href="#">
+      password?
+     </a>
+    </div>
+   </div>
+   <!-- Footer -->
+   <div class="mt-12 text-center text-gray-600 text-sm">
+    <p>
+     Need Help?
+    </p>
+    <p>
+     We're here for you. Call us toll-free at
+     <a class="text-blue-500 underline" href="tel:1-844-553-7130">
+      1-844-553-7130
+     </a>
+     , Sunday to Saturday, excluding holidays.
+    </p>
+   </div>
+   <!-- Chat Icon -->
+   <div class="fixed bottom-4 right-4">
+    <button class="bg-blue-500 text-white p-4 rounded-full shadow-lg">
+     <i class="fas fa-comment-alt">
+     </i>
+    </button>
+   </div>
+  </div>
+ </body>
+</html>
